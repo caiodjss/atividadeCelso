@@ -1,0 +1,110 @@
+/*GLOBAL*/
+body {
+    margin: 0;
+    font-family: "Inter", Arial, sans-serif;
+    background: linear-gradient(135deg, #0d1b2a, #3a0ca3);
+    background-size: cover;
+    background-attachment: fixed;
+    color: #fff;
+}
+
+/*Centralização geral*/
+.center-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+}
+
+/*Card padrão*/
+.card {
+    background: #fff;
+    color: #000;
+    width: 400px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+}
+
+/*Títulos*/
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0d47a1;
+}
+
+/*Inputs*/
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #006ad4;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #0054ab;
+}
+
+/*Links*/
+a {
+    color: #0d47a1;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 90px;
+    margin-bottom: 10px;
+}
+
+/*Página Home (Grade de Horários)*/
+.schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    padding: 20px;
+}
+
+.schedule-item {
+    background: rgba(255,255,255,0.15);
+    padding: 15px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.schedule-item:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+/*Página de Filtros*/
+.filter-group {
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    display: block;
+}

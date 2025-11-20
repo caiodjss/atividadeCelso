@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <title>Horário</title>
+</head>
+<body>
+
+<h1 style="text-align:center; margin-top:20px;">Meu Horário Semanal</h1>
+
+<div class="schedule-grid">
+
+    <div class="schedule-item" onclick="openDetail(1)">
+        <strong>Segunda</strong><br>
+        18:00 - 22:00 <br>
+        Eletricidade Básica
+    </div>
+
+    <div class="schedule-item" onclick="openDetail(2)">
+        <strong>Terça</strong><br>
+        18:00 - 22:00 <br>
+        Automação I
+    </div>
+
+    <div class="schedule-item" onclick="openDetail(3)">
+        <strong>Quarta</strong><br>
+        18:00 - 22:00 <br>
+        Instrumentação
+    </div>
+
+    <div class="schedule-item" onclick="openDetail(4)">
+        <strong>Quinta</strong><br>
+        18:00 - 22:00 <br>
+        Mecatrônica
+    </div>
+
+    <div class="schedule-item" onclick="openDetail(5)">
+        <strong>Sexta</strong><br>
+        18:00 - 22:00 <br>
+        Robótica
+    </div>
+
+</div>
+
+<button style="width:200px; margin: 20px auto; display:block" onclick="goTo('filtros.html')">
+    Ajustar / Filtrar Horário
+</button>
+
+</body>
+</html>

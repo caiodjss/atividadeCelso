@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <title>Filtros</title>
+</head>
+<body>
+
+<div class="center-container">
+    <div class="card">
+
+        <h1>Filtros do Horário</h1>
+
+        <div class="filter-group">
+            <label>Unidade:</label>
+            <select>
+                <option>SENAI - Unidade 1</option>
+                <option>SENAI - Unidade 2</option>
+            </select>
+        </div>
+
+        <div class="filter-group">
+            <label>Dia da Semana:</label>
+            <select>
+                <option>Todos</option>
+                <option>Segunda</option>
+                <option>Terça</option>
+                <option>Quarta</option>
+                <option>Quinta</option>
+                <option>Sexta</option>
+            </select>
+        </div>
+
+        <div class="filter-group">
+            <label>Formato de Visualização:</label>
+            <select>
+                <option>Grade Semanal</option>
+                <option>Lista de Aulas</option>
+            </select>
+        </div>
+
+        <button onclick="aplicarFiltros()">Aplicar Filtros</button>
+
+        <button onclick="goTo('home.html')" style="background:#555; margin-top:10px">
+            Voltar
+        </button>
+    </div>
+</div>
+
+</body>
+</html>
